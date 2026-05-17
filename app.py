@@ -19,7 +19,7 @@ from api import (
 
 ensure_ready()
 
-st.set_page_config(page_title="智寻 - 校园失物招领", page_icon="🔍", layout="wide")
+st.set_page_config(page_title="瞳数寻物 - 校园失物招领", page_icon="🔍", layout="wide")
 
 PAGES = ["首页", "失物登记", "招领登记", "物品列表", "📊 统计看板"]
 
@@ -33,7 +33,7 @@ if "filter_shape" not in st.session_state:
 
 def render_sidebar():
     with st.sidebar:
-        st.title("🔍 智寻")
+        st.title("🔍 瞳数寻物")
         st.caption("AI 驱动的校园失物招领平台")
         st.divider()
         for p in PAGES:
