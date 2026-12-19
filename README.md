@@ -1,11 +1,11 @@
-# 瞳数寻物 · Pupil-number-search
+# 瞳数寻物 · PupilSearch
 
 [![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=flat-square&logo=python&logoColor=white)](#技术栈)
 [![Streamlit](https://img.shields.io/badge/Streamlit-Web%20UI-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)](#技术栈)
 [![OpenCV](https://img.shields.io/badge/OpenCV-CV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)](#技术栈)
 [![SQLite](https://img.shields.io/badge/SQLite-Database-003B57?style=flat-square&logo=sqlite&logoColor=white)](#技术栈)
 
-> 融合 AI 图像识别与数据统计的校园失物招领系统，适用于高校、园区、图书馆等场景，提升失物找回效率。
+> OpenCV + PaddleOCR 驱动的校园失物检索与统计系统。
 
 ---
 
