@@ -9,6 +9,27 @@
 
 ---
 
+## 🖼️ 系统界面实机预览
+
+<table>
+  <tr>
+    <td width="33.3%">
+      <img src="docs/preview/register.jpg" alt="招领登记界面" width="100%" /><br />
+      <sub><b>失物 / 招领登记</b> — 拍照上传自动识别特征</sub>
+    </td>
+    <td width="33.3%">
+      <img src="docs/preview/filter-list.jpg" alt="多维度物品筛选列表" width="100%" /><br />
+      <sub><b>多维检索列表</b> — 关键词 + 颜色 / 形状联合筛选</sub>
+    </td>
+    <td width="33.3%">
+      <img src="docs/preview/dashboard.jpg" alt="统计看板与报表导出" width="100%" /><br />
+      <sub><b>数据统计看板</b> — 交互式分布图表与 Excel 导出</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
 ## ✨ 核心功能
 
 - **AI 自动特征提取**：拾主拍照上传物品照片，系统自动识别物品的颜色、形状与表面文字标签。
